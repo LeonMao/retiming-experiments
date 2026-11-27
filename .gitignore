@@ -1,0 +1,11 @@
+/build*/
+/output/
+/data/
+/experiments/
+/.venv/
+__pycache__/
+*.pyc
+*.zip
+*.jsonl
+*.dll
+*.exe
