@@ -65,6 +65,6 @@ The first command reports the repair status. A feasible first repair produces tw
 
 The cohort drivers expect separately supplied files under `experiments/protocols/`, `experiments/results/`, `data/` and `output/`, relative to this checkout. Run replays in a disposable working copy. The formal planning path uses the original LaCAM planner, CBC runtime, and restoration manifest. `src/restore_independent_driver.py` supports the original upstream archive. The two quick-start paths above use generated or caller-supplied inputs. Archived observations, paper sources, binaries and third-party packages are excluded from this source distribution.
 
-## Release status
+## License
 
-Local review copy. The authors will select a distribution license before public release.
+The experimental source code is released under the MIT License. See LICENSE for details.
